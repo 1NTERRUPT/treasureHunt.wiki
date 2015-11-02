@@ -1,4 +1,4 @@
-# Welcome to the Treasure Hunt wiki! #
+# Welcome to the Treasure Hunt Wiki! #
 
 ## Purpose ##
 
@@ -24,6 +24,5 @@ The Purdue Model (see diagram below) is a reference model used to describe indus
 
 ![Purdue Model diagram] (http://www.cisco.com/c/dam/en/us/td/i/200001-300000/220001-230000/227001-228000/227643.eps/_jcr_content/renditions/227643.jpg)
 
-## The Model and the Treasure Hunt ##
-
-
+## The Role of Model in the Treasure Hunt ##
+The "industrial" environments that we will be build into the treasure hunt will follow the Purdue Model. In general, there will be a corporate network with WiFi, a file server, workstations, and other similar devices to represent a corporate network. There will be a DMZ under which there will be a Level 3 file server (and other devices), Raspberry Pis to represent HMI systems at Level 2, Arduinos and other hardware controllers at Level 1, and motors, pumps, sensors, etc. at Level 0.
