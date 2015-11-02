@@ -23,3 +23,6 @@ The Purdue Model (see diagram below) is a reference model used to describe indus
 
 ## The Role of Model in the Treasure Hunt ##
 The "industrial" environments that we will be build into the treasure hunt will follow the Purdue Model. In general, there will be a corporate network with WiFi, a file server, workstations, and other similar devices to represent a corporate network. There will be a DMZ under which there will be a Level 3 file server (and other devices), Raspberry Pis to represent HMI systems at Level 2, Arduinos and other hardware controllers at Level 1, and motors, pumps, sensors, etc. at Level 0.
+
+## How Are Points Assigned? ##
+We don't score during the Treasure Hunt - at least, not at this point. These networks will contain enough real-world vulnerabilities and problems that it's doubtful anyone will get through them all in the time allotted, but getting through them all isn't the point. The point is to understand how the people our participants may some day be responsible for protecting make mistakes and behave in ways that put their environments at risk. Understanding the human element and knowing how to mitigate those risks will put them in a better place to defend their environments.
