@@ -12,12 +12,16 @@ We are introducing ICS concepts into the treasure hunt starting with the Worcest
 
 ## The Purdue Model: Overview ##
 
-The Purdue Model ![Purdue Model diagram] (http://www.cisco.com/c/dam/en/us/td/i/200001-300000/220001-230000/227001-228000/227643.eps/_jcr_content/renditions/227643.jpg) is a reference model used to describe industrial networks at a high level. In short, there are five levels:
+The Purdue Model (see diagram below) is a reference model used to describe industrial networks at a high level. In short, there are five levels:
 - Levels 4 and 5 represent the corporate network, which is also referred to as the IT network;
 - A DMZ sits between Levels 4 and 3;
 - Level 3 consists of higher level infrastructure systems, which can include common IT systems such as directory servers, although they may be independent of their corporate counterparts;
 - Level 2 consists of systems such as human-machine interface (HMI) applications and supervisory control and data acquisition (SCADA) systems that aggregate lower level inputs for monitoring, reporting, and decision-making purposes;
 - Level 1 devices will include process logic controllers (PLCs), remote terminal units (RTUs), and other similar devices that operate Level 0 devices and feed data up to Level 2;
 - Level 0 are the devices such as actuators, sensors, and so on that perform tasks and report to Level 1.
+
+## The Purdue Model: Sample Diagram ##
+
+![Purdue Model diagram] (http://www.cisco.com/c/dam/en/us/td/i/200001-300000/220001-230000/227001-228000/227643.eps/_jcr_content/renditions/227643.jpg)
 
 
